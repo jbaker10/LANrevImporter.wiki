@@ -1,4 +1,4 @@
-* Input Variables:
+* **Input Variables:**
   * [[dest_payload_path]]
   * [[sdpackages_ampkgprops_path]]
   * [[source_payload_path]]
