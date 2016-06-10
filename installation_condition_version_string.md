@@ -10,6 +10,6 @@ The `installation_condition_version_string` key allows you to enter the Version 
 ```
 This will add an installation condition to the uploaded package to only install on systems where version "42" of a defined application is installed.
 
-**Note*: This key must be used in conjunction with the `installation_condition_name`.
+**Note**: This key must be used in conjunction with the `installation_condition_name`.
 
 **Required**: False
