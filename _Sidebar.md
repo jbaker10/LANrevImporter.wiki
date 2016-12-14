@@ -2,6 +2,7 @@
   * [[add_s_to_availability_date]]
   * [[availability_hour]]
   * [[dest_payload_path]]
+  * [[download_payloads_before_user_dialog]]
   * [[import_pkg_to_servercenter]]
   * [[installation_condition_name]]
   * [[installation_condition_version_string]]
