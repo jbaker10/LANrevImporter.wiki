@@ -14,3 +14,4 @@
   * [[sd_name_prefix]]
   * [[sdpackages_ampkgprops_path]]
   * [[source_payload_path]]
+  * [[staging_server_option]]
