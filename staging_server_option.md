@@ -1,5 +1,3 @@
-##staging_server_option
-
 ### Description
 The `staging_server_option ` key sets the distribution point options that a package should be deployed through.
 
