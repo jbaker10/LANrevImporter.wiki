@@ -1,9 +1,7 @@
-##installation_condition_version_string
-
 ### Description
 The `installation_condition_version_string` key allows you to enter the Version String that the app must be on the system in order to install. This corresponds to the "File Version String" operator.
 
-####Example Usage:
+#### Example Usage:
 ```
 <key>installation_condition_version_string</key>
 <string>42</string>
