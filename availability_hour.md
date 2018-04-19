@@ -1,9 +1,7 @@
-##availability_hour
-
 ### Description
 The `availability_hour` key allows you to input what time the package should be made available using 24-hour time format. I.e. 20 is 8PM.
 
-####Example Usage:
+#### Example Usage:
 ```
 <key>availability_hour</key>
 <string>20</string>
