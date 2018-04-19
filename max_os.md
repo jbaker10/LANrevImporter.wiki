@@ -1,5 +1,3 @@
-##max_os
-
 ### Description
 The `max_os` key allows you to specify the minimum OS version. 
 
@@ -20,9 +18,10 @@ The `max_os` key allows you to specify the minimum OS version.
   * OSX10.10
   * OSX10.11
 
-####Example Usage:
+#### Example Usage:
 ```
 <key>max_os</key>
 <string>OSX10.9</string>
 ```
+
 **Required**: False
