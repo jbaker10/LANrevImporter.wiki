@@ -1,5 +1,3 @@
-##min_os
-
 ### Description
 The `min_os` key allows you to specify the minimum OS version. Options are: 
 * AnyWin
@@ -18,9 +16,10 @@ The `min_os` key allows you to specify the minimum OS version. Options are:
 * OSX10.10
 * OSX10.11
 
-####Example Usage:
+#### Example Usage:
 ```
 <key>min_os</key>
 <string>OSX10.9</string>
 ```
+
 **Required**: False
