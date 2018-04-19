@@ -1,9 +1,7 @@
-##add_s_to_availability_date
-
 ### Description
 The `add_s_to_availability_date` key allows you to input an additional number of seconds to be added to the AvailabilityDate on the default .ampkgprops.
 
-####Example Usage:
+#### Example Usage:
 ```
 <key>add_s_to_availability_date</key>
 <string>86400</string>
